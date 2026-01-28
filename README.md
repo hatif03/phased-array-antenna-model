@@ -1,11 +1,11 @@
 # Phased Array Antenna Modeling
 
-[![CI](https://github.com/jman4162/Phased-Array-Antenna-Model/actions/workflows/ci.yml/badge.svg)](https://github.com/jman4162/Phased-Array-Antenna-Model/actions/workflows/ci.yml)
+[![CI](https://github.com/hatif03/phased-array-antenna-model/actions/workflows/ci.yml/badge.svg)](https://github.com/hatif03/phased-array-antenna-model/actions/workflows/ci.yml)
 [![PyPI version](https://img.shields.io/pypi/v/phased-array-modeling.svg)](https://pypi.org/project/phased-array-modeling/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/phased-array-modeling.svg)](https://pypi.org/project/phased-array-modeling/)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jman4162/Phased-Array-Antenna-Model/blob/main/Phased_Array_Demo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hatif03/phased-array-antenna-model/blob/main/Phased_Array_Demo.ipynb)
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://phased-array-antenna-model.streamlit.app/)
 
 A comprehensive Python library for computing and visualizing phased array antenna radiation patterns. Features **125x faster** vectorized computations, multiple array geometries, advanced beamforming, and interactive 3D visualization.
@@ -53,8 +53,8 @@ pip install "phased-array-modeling[full]"
 ### For development
 
 ```bash
-git clone https://github.com/jman4162/Phased-Array-Antenna-Model.git
-cd Phased-Array-Antenna-Model
+git clone https://github.com/hatif03/phased-array-antenna-model.git
+cd phased-array-antenna-model
 pip install -e ".[dev]"
 ```
 
@@ -220,15 +220,13 @@ If you use this library in your research, please cite:
 
 ```bibtex
 @software{phased_array,
-  author = {Hodge, John},
+  author = {hatif03},
   title = {Phased Array Antenna Modeling},
-  url = {https://github.com/jman4162/Phased-Array-Antenna-Model},
+  url = {https://github.com/hatif03/phased-array-antenna-model},
   year = {2024}
 }
 ```
 
 ## Contact
 
-John Hodge - jah70@vt.edu
-
-Project Link: [https://github.com/jman4162/Phased-Array-Antenna-Model](https://github.com/jman4162/Phased-Array-Antenna-Model)
+Project Link: [https://github.com/hatif03/phased-array-antenna-model](https://github.com/hatif03/phased-array-antenna-model)

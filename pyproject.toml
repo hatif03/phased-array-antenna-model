@@ -9,7 +9,7 @@ description = "Comprehensive Python library for phased array antenna modeling an
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "John Hodge", email = "jah70@vt.edu"}
+    {name = "hatif03"}
 ]
 keywords = [
     "phased array",
@@ -58,9 +58,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jman4162/Phased-Array-Antenna-Model"
-Repository = "https://github.com/jman4162/Phased-Array-Antenna-Model"
-Issues = "https://github.com/jman4162/Phased-Array-Antenna-Model/issues"
+Homepage = "https://github.com/hatif03/phased-array-antenna-model"
+Repository = "https://github.com/hatif03/phased-array-antenna-model"
+Issues = "https://github.com/hatif03/phased-array-antenna-model/issues"
 
 [tool.setuptools.packages.find]
 include = ["phased_array*"]

@@ -68,9 +68,8 @@ Use the sidebar to navigate between different tools:
 ### About
 
 Built with [Streamlit](https://streamlit.io) and the
-[phased_array](https://github.com/jman4162/Phased-Array-Antenna-Model) Python package.
+[phased_array](https://github.com/hatif03/phased-array-antenna-model) Python package.
 
-**Author:** John Hodge
 **License:** MIT
 """)
 
@@ -80,7 +79,7 @@ st.sidebar.success("Select a page above to get started!")
 st.sidebar.markdown("---")
 st.sidebar.markdown("""
 ### Resources
-- [GitHub Repository](https://github.com/jman4162/Phased-Array-Antenna-Model)
-- [Demo Notebook](https://colab.research.google.com/github/jman4162/Phased-Array-Antenna-Model/blob/main/Phased_Array_Demo.ipynb)
-- [Documentation](https://github.com/jman4162/Phased-Array-Antenna-Model#readme)
+- [GitHub Repository](https://github.com/hatif03/phased-array-antenna-model)
+- [Demo Notebook](https://colab.research.google.com/github/hatif03/phased-array-antenna-model/blob/main/Phased_Array_Demo.ipynb)
+- [Documentation](https://github.com/hatif03/phased-array-antenna-model#readme)
 """)
